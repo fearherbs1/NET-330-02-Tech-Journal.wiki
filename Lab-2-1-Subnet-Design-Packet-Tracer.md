@@ -21,7 +21,7 @@ enter the inerface menu:
 Then set the port to trunk or access:  
 Trunk:  
 `switchport mode trunk`  
-Access:
+Access:  
 `switchport mode access`  
 
 ### Configure interfaces in "ranges"  
