@@ -1,4 +1,4 @@
-Commands to navigate different modes on a Cisco Switch/Router:  
+### Commands to navigate different modes on a Cisco Switch/Router:  
 enter privileged mode:  
 `enable`  
 enter config mode:  
@@ -8,14 +8,14 @@ save config (must be in privileged mode):
 Help command:  
 `?`  
 
-Commands to create VLANS on switch  
+### Commands to create VLANS on a switch  
 Use the following command while in config mode:  
 `vlan x`  
 where x is the vlan number.  
-Then set the name with
+Then set the name with  
 `name coolVlan`  
 
-Setting access and trunk ports on switch  
+### Setting access and trunk ports on switch  
 enter the inerface menu:  
 `interface fa0/1`  
 Then set the port to trunk or access:  
@@ -24,6 +24,6 @@ Trunk:
 Access:
 `switchport mode access`  
 
-Configure interfaces in "ranges"  
+### Configure interfaces in "ranges"  
 `interface range fa0/x-y`  
 where x and y are the interface numbers
