@@ -33,13 +33,14 @@ To accomplish this use the following command on each interface as necessary:
 Here is an example where our dhcp server is located at 192.168.1.5:  
 `router1(config-if)#ip helper-address 192.168.1.5`
 
-How to create pools
-Working with serverPool
-Assigning ip helper addresses
-Any issues you encountered
-
-
 ## Lab 4-1: Network in PT
+
+### PT Notes:
+Autosave can be enabled in the preferences menu under:  
+`Options ---> Prefrences ----> misalaious ---> autosave`  
+
+Be sure to save after turning this setting on as it will not start working unless 1 manual save is done!  
+
 
 Include any notes on using Packet Tracer
 Identify any issues your ran into and how you resolved- including commands to review configuration and status
