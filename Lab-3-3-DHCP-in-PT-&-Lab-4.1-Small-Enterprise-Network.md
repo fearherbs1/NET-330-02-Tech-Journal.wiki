@@ -12,11 +12,20 @@ Here we can see an example config of the clinic network on a /23 subnet.
 #### Router
 Here are the commands to set up a DHCP server on a router for a simple 192.168.0.0/24 network:  
 
-Set the reserved addresses that DHCP will not give out: `router1(config)#ip dhcp excluded-address 192.168.0.1 192.168.0.50`    
-Create the DHCP pool, in this case, it is named `CoolDHCPPool`: `router1(config)#ip dhcp pool CoolDHCPPool`  
-Set the Network address and the subnet for the DHCP enabled network: `router1(dhcp-config)#network 192.168.0.0 255.255.255.0`  
-Set the Default gateway for the DHCP enbaled network: `router1(dhcp-config)#default-router 192.168.0.1`  
-Floor1(dhcp-config)#dns-server 192.168.0.1
+Set the reserved addresses that DHCP will not give out:   
+`router1(config)#ip dhcp excluded-address 192.168.0.1 192.168.0.50`    
+  
+Create the DHCP pool, in this case, it is named `CoolDHCPPool`:  
+ `router1(config)#ip dhcp pool CoolDHCPPool`    
+  
+Set the Network address and the subnet for the DHCP enabled network:  
+ `router1(dhcp-config)#network 192.168.0.0 255.255.255.0`    
+  
+Set the Default gateway for the DHCP enabled network:   
+`router1(dhcp-config)#default-router 192.168.0.1`  
+  
+Set the dns server for the DHCP enabled Network:    
+`router1(dhcp-config)#dns-server 192.168.0.1`  
 
 
 How to create pools
