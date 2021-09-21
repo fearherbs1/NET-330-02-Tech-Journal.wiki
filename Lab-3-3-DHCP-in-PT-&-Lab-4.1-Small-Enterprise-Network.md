@@ -27,6 +27,11 @@ Set the Default gateway for the DHCP enabled network:
 Set the dns server for the DHCP enabled Network:    
 `router1(dhcp-config)#dns-server 192.168.0.1`  
 
+### IP Helper  
+If a DHCP server is not located on the main router the router needs to know where it is located in order for clients to get IP addresses.   
+To accomplish this use the following command on each interface as necessary:  
+Here is an example where our dhcp server is located at 192.168.1.5:  
+`router1(config-if)#ip helper-address 192.168.1.5`
 
 How to create pools
 Working with serverPool
