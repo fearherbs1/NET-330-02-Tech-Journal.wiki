@@ -45,6 +45,14 @@ Be sure to save after turning this setting on as it will not start working unles
 Port Labels can also be enabled to make it easier to see where each cable is connected:  
 `Options ---> Preferences ----> "Always show port labels in logical workspace"`  
 
+### Command Notes:
+#### Show command:
+The show command is super useful in troubleshooting and it can be used in many ways.  
+Here are some examples: (Note these commands can only be run in priv-exec mode (the hashtag) and NOT config mode)  
+Show interface config: ` show interface {interfacename}`  
+Show running-config: `show run`  
+Show DHCP leased addresses: `show ip dhcp binding`  
+Show DHCP configured pools: `show ip dhcp pool`  
 
 Include any notes on using Packet Tracer
 Identify any issues your ran into and how you resolved- including commands to review configuration and status
