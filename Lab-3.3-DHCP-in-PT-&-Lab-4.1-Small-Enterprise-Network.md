@@ -36,10 +36,14 @@ Here is an example where our dhcp server is located at 192.168.1.5:
 ## Lab 4-1: Network in PT
 
 ### PT Notes:
+#### Autosave
 Autosave can be enabled in the preferences menu under:  
 `Options ---> Prefrences ----> misalaious ---> autosave`  
-
 Be sure to save after turning this setting on as it will not start working unless 1 manual save is done!  
+
+#### Show Port Labels:
+Port Labels can also be enabled to make it easier to see where each cable is connected:  
+`Options ---> Preferences ----> "Always show port labels in logical workspace"`  
 
 
 Include any notes on using Packet Tracer
