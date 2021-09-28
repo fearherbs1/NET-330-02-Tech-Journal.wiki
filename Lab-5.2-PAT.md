@@ -13,3 +13,9 @@ interface serial 0/0/0
 ip nat outside
 exit
 ```
+
+Then we need to configure our nat pool. In this case we only have 1 address so there will be the same IP twice when defining the range. If you had a range of IP addresses you would insert the first and then the last IP in this command:  
+`ip nat pool TestPool 30.0.0.120 30.0.0.120 netmask 255.0.0.0`  
+
+
+
