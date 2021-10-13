@@ -1,1 +1,1 @@
-Welcome to the SEC-330-02-Tech-Journal wiki!
+Welcome to Thomas's SEC-330-02 Tech Journal!
