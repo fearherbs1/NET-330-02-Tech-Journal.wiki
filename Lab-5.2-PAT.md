@@ -44,5 +44,8 @@ Simulation mode is an awesome tool in PT that we can use to help troubleshoot is
 We can access it by entering clicking the `simulation` button in the bottom right of PT:  
 ![](https://i.imgur.com/4ShnQM2.png)
 
+Once we enter simulation mode we can select what protocols show up in it to filter out all of the unwanted noise:  
+
+![](https://i.imgur.com/qLIaPq0.png)  
 
 
