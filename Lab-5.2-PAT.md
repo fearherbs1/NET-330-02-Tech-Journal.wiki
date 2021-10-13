@@ -49,3 +49,13 @@ Once we enter simulation mode we can select what protocols show up in it to filt
 ![](https://i.imgur.com/qLIaPq0.png)  
 
 
+We can then see each packet's step and data along its journey using the play controls:   
+![](https://i.imgur.com/qe83CRz.png)
+
+In this case we have a simple ping to the default gateway:  
+![](https://i.imgur.com/C7k0tJX.png)
+
+we can also click on the packet and view its details:  
+![](https://i.imgur.com/9ATLxFE.png)
+
+
