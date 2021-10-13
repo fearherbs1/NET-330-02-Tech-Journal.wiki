@@ -39,9 +39,10 @@ icmp 30.0.0.120:3        192.168.0.7:3      20.0.0.2:3         20.0.0.2:3
 icmp 30.0.0.120:4        192.168.0.7:4      20.0.0.2:4         20.0.0.2:4
 ```  
 
-
-
-
+# Using Simulation Mode and Protocol filters in Packet Tracer:
+Simulation mode is an awesome tool in PT that we can use to help troubleshoot issues.  
+We can access it by entering clicking the `simulation` button in the bottom right of PT:  
+![](https://i.imgur.com/4ShnQM2.png)
 
 
 
