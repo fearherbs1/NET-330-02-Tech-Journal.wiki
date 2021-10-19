@@ -6,3 +6,13 @@ First be sure that every interface is set up with an IP:
 `interface gx/x`  
 `ip add {ip address} {subnet mask}`  
 `no shut`  
+
+First Chose a process ID and enter the config menu, for this example we will use 1 (this is from the config menu):  
+`router ospf 1`  
+  
+Now, on each router, enter the networks using the following command for EVERY DIRECTLY CONNECTED NETWORK TO THAT SPECIFIC ROUTER:  
+For example, If we have a router with 2 interfaces, 192.168.1.1/24 and 192.168.2.1/24, both of those networks would be entered:  
+Note: Be sure to use a wildcard mask, not the normal subnet mask. A wildcard mask is the inverse of the networks subnet mask:      
+
+`network 192.168.1.0 0.0.0.255 area 0`    
+`network 192.168.2.0 0.0.0.255 area 0`  
