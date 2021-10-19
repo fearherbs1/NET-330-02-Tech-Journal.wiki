@@ -19,3 +19,24 @@ Note: Be sure to use a wildcard mask, not the normal subnet mask. A wildcard mas
 
 
 Note that we are using area 0 as this is a single area OSPF configuration.   
+
+
+# Add Authentication to OSPF
+Our current setup does not have any authentication, enabling it will make our system more secure.   
+
+First, enable md5 based authentication on all routers for the ospf process id:  
+```
+enable
+conf t
+router ospf 1 
+area 0 authentication message-digest
+exit
+
+```
+
+Then, on every interface that is using OSPF apply the password:  
+```
+interface g0/0
+ip ospf message-digest-key 1 md5 passw0rd123
+```
+Done! now it will take a bit to converge, but your new neighbors will now be transferring routing data securely!
