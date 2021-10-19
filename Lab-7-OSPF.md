@@ -16,3 +16,6 @@ Note: Be sure to use a wildcard mask, not the normal subnet mask. A wildcard mas
 
 `network 192.168.1.0 0.0.0.255 area 0`    
 `network 192.168.2.0 0.0.0.255 area 0`  
+
+
+Note that we are using area 0 as this is a single area OSPF configuration.   
