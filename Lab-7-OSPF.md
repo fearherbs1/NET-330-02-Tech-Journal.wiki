@@ -31,7 +31,6 @@ conf t
 router ospf 1 
 area 0 authentication message-digest
 exit
-
 ```
 
 Then, on every interface that is using OSPF apply the password:  
