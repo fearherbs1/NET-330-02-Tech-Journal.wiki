@@ -13,4 +13,9 @@ BGP peers are manually configured, so each neighbor has to be configured this wa
 ## Advertise networks:  
 With BGP all directly connected networks do not need to be advertised as long as each network is being advertised at least once:  
 Example syntax:  
-`Router(config-router)#network {network address} mask {network mask}`   
+`Router(config-router)#network {network address} mask {network mask}` 
+
+## Redistribute OSFP routes through BGP:  
+This is useful for an edge router in the case that you want external traffic to route within your OSPF area:    
+`Router(config-router)#redistribute ospf {ospf process id}`  
+  
