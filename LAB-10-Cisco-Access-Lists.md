@@ -39,3 +39,7 @@ R3(config-if)#ip access-group STND-1 in
 R3(config-if)#
 
 ```
+
+
+
+https://packetlife.net/media/library/14/IOS_IPv4_Access_Lists.pdf 
