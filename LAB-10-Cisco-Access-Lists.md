@@ -25,9 +25,11 @@ First, we create the list and give it a name:
 `ip access-list extended BLOCK_LIST_2`  
 
 Then we add our rules here we have much more control below is just an example: 
-more options can be seen in the cheatsheet below   
+more options can be seen in the cheat sheet below   
 
-`permit ip {source address} {source subnet} {destination address} {destination subnet}
+`permit ip {source address} {source subnet} {destination address} {destination subnet}`
+
+
 
 # Cheat sheet:
 
