@@ -40,6 +40,8 @@ R3(config-if)#
 
 ```
 
+# Cheat sheet:
 
+![](https://i.imgur.com/cjcysWT.png)
 
-https://packetlife.net/media/library/14/IOS_IPv4_Access_Lists.pdf 
+Source: https://packetlife.net/media/library/14/IOS_IPv4_Access_Lists.pdf 
