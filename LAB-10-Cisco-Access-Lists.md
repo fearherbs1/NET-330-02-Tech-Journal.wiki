@@ -50,6 +50,15 @@ First, we create the list and give it a name:
 This will enter us into the config for that list now we can block the subnet we want:    
 `deny source 192.168.11.0 0.0.0.255`  
 
+Then we need to add another statement to this list to allow all other traffic through:
+**Note that the order of the statements matters!**  
+`permit any`  
+
+We can then exit out and enter the interface we want to apply the ACL to:
+`interface fa0/1`    
+
+And then apply it and add our direction (in or out):  
+`ip access-group BLOCK_LIST_1 {direction}`
 
 
 # Cheat sheet:
