@@ -39,8 +39,22 @@ R3(config-if)#ip access-group STND-1 in
 R3(config-if)#
 
 ```
+# ACL Commands:
+## Standard Access List
+Here are the basic steps to create an access list.   
+In this example, we are going to block all traffic from 192.168.1.1/24. 
+
+First, we create the list and give it a name:  
+`ip access-list standard BLOCK_LIST_1`    
+
+This will enter us into the config for that list now we can block the subnet we want:    
+`deny source 192.168.11.0 0.0.0.255`  
+
+
 
 # Cheat sheet:
+
+Below is a cool cheat sheet I found that also covers these commands. 
 
 ![](https://i.imgur.com/cjcysWT.png)
 
