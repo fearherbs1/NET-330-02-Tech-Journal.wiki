@@ -29,6 +29,9 @@ more options can be seen in the cheat sheet below
 
 `permit ip {source address} {source subnet} {destination address} {destination subnet}`
 
+Once we finish our list we apply it to an interface via the same way as a standard:  
+`interface fa0/1`   
+`ip access-group BLOCK_LIST_2{direction}`  
 
 
 # Cheat sheet:
